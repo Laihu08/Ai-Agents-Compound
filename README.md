@@ -1,5 +1,9 @@
 # AI Agents & Compound AI
 
+<p align="center">
+  <img src="docs/assets/project-banner.svg" width="880" alt="AI Agents &amp; Compound AI: How language models, data and tools work together">
+</p>
+
 ## Introduction
 Artificial Intelligence (AI) has evolved significantly in recent years, and 2024 is poised to be the year of AI Agents. The shift from monolithic models to **Compound AI Systems** has enabled more modular, adaptable, and intelligent AI applications.
 
